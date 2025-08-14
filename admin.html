@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zellão Barbearia - Controle</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="logo.png" alt="Zellão Barbearia" class="logo">
+    <h1>Controle de Agendamentos</h1>
+</header>
+
+<div class="card">
+    <h2>Agendamentos</h2>
+    <table id="tabelaAgendamentos">
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Serviço</th>
+                <th>Preço</th>
+                <th>Data</th>
+                <th>Hora</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+    <div id="totalDia" class="preco"></div>
+</div>
+
+<script src="script.js"></script>
+<script>
+    mostrarAgendamentosAdmin();
+</script>
+</body>
+</html>
